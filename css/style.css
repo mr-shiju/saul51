@@ -16,13 +16,13 @@ a{
 
 .container{
 
-width: 1320px;
+width: 1140px;
 margin: 0 auto;
 }
 
 /* All Common css  End here */
 
-/* headerpart start here */
+/* headerpart css start here */
 
 #headerPart{
   background-color: #222831;
@@ -47,12 +47,29 @@ margin: 0 auto;
      font-size: 18px;
      color: #EEEEEE;
 }
-/* headerpart end here */
+/* headerpart css end here */
+
+/* banner part css star here */
 
 #bannerPart{
    background-color: #222831; 
    padding-top: 163px;
-   padding-bottom:  73px; ;
+   padding-bottom:  73px; 
+}
+.bannerContent{
+    display: flex;
+    gap: 48px;
+}
+
+.bannerLeft{
+    margin-top: 39px;
+    margin-left: 90px;
+    position: relative;
+}
+.bannerLeft img{
+    position: absolute;
+    top: 50px;
+    left: -95px;
 }
 .bannerLeft h1{
     font-family: "Poppins", sans-serif;
@@ -67,3 +84,233 @@ margin: 0 auto;
 .bannerLeft h1 span{
     color: #00ADB5;
 }
+
+.bannerBtn{
+    display: flex;
+    flex-direction: row;
+    gap: 24px;
+    margin-top: 48px;
+}
+.bannerBtn button{
+    padding: 10px 32px;
+    background-color: #00ADB5;
+    border: none;
+    border-radius: 24px;
+    font-family:  "Poppins", sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    color: #EEEEEE;
+    text-shadow:  0px 4px 4px  rgba(0, 0, 0, 0.5);
+    cursor: pointer;
+}
+
+.bannerBtn button:hover{
+    background-color: rgba(57, 62, 70, 0.75);
+    opacity: 75%;
+    transition: linear all .4s;
+}
+
+/* banner part css end here */
+
+/* about part css start here */
+
+#aboutPart{
+    background-color: #222831;
+    padding-top: 230px;
+    padding-bottom: 69px;
+    align-items: center;
+    
+
+}
+
+.aboutLeft h2{
+font-family:"Poppins", sans-serif; 
+font-weight: 700;
+font-size: 64px;
+line-height: 96px;
+color: #ffffff;
+margin-bottom: 10px;
+left: 80px;
+}
+.aboutLeft h2 span{
+    color: #00ADB5;
+}
+.aboutLeft{
+    margin-top: 26px;
+    position: relative;
+}
+.music{
+      position: absolute;
+    top:-15%;
+    left: 0%;
+    width: 70px;
+    height: 70px;
+}
+
+.bulb{
+      position: absolute;
+    top:0%;
+    left: 90%;
+    width: 70px;
+    height: 70px;
+}
+
+.spring{
+      position: absolute;
+    bottom:25%;
+    left: 50%;
+    width: 90px;
+    height: 60px;
+}
+.aboutLeft p{
+font-family:"Poppins", sans-serif; 
+font-weight: 400;
+font-size: 18px;
+color: #EEEEEE;
+opacity: 75%;
+margin-bottom: 10px;
+width: 389px;
+}
+
+.aboutLeft p span{
+
+font-weight: 700;
+font-size: 18px;
+color: white;
+opacity: 100%;
+
+}
+
+.aboutContent{
+    display: flex;
+    gap: 180px;
+}
+
+.aboutRight {
+position: relative;
+}
+
+.nakDaka{
+     position: absolute;
+    top: 35%;
+    left: 32%;
+    width: 70px;
+    height: 70px;
+}
+
+.custom-line {
+    width: 1240px;
+    height: 1px;
+
+    background-color: rgba(238, 238, 238, 0.1);
+
+    border: 1px solid rgba(238, 238, 238, 0.1);
+    box-sizing: border-box;
+}
+ /* about part css end here */
+ /* work part css start here */
+#workPart{
+background-color: #222831;
+    padding-top: 230px;
+    padding-bottom: 69px;
+    align-items: center;
+background-image: url(../images/work.png);
+background-repeat: no-repeat;
+background-position: center;
+background-size:1280px 1080px ;
+}
+.workOne{  
+    font-family:"Poppins", sans-serif; 
+font-weight: 500;
+font-size: 44px;
+line-height: 96px;
+color: #ffffff;
+margin-bottom: 120px;
+letter-spacing: 0;
+}
+.workOne span{
+color: #00ADB5;
+}
+.workBtn{
+display: flex;
+flex-direction: row;
+gap: 24px;
+margin-top: 16px;
+}
+.workBtn button{
+     padding: 10px 32px;
+    background-color: #00ADB5;
+    border: none;
+    border-radius: 24px;
+    font-family:  "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 18px;
+    color: #EEEEEE;
+    text-shadow:  0px 4px 4px  rgba(0, 0, 0, 0.5);
+    cursor: pointer;
+}
+.workBtn button:hover{
+    background-color: rgba(57, 62, 70, 0.75);
+    opacity: 75%;
+    transition: linear all .4s;
+}
+.workimg{
+    display: flex;
+    flex-direction: row;
+    gap: 24px;
+    margin-top: 48px;
+}
+/* work part css end here */
+
+/* Project part css star here */
+
+
+#projectPart{
+    background-color: #222831;
+    padding-top: 163px;
+    padding-bottom: 73px;
+    
+     
+}
+
+.projectContent{
+    display: flex;
+    gap: 48px;
+}
+
+.projectLeft{
+    margin-top: -30px;
+    margin-left: 90px;
+    position: relative;
+    padding-bottom: 569px;
+}
+
+.projectLeft h2 {
+    font-family: "Poppins", sans-serif;
+     font-weight: 700;
+     font-size: 64px;
+     line-height: 96px;
+     color: #EEEEEE;
+     width: 586px;
+
+
+}
+
+.projectLeft h2 span{
+    color: #00ADB5;
+}
+.stairs{
+     position:absolute;
+    top:20%;
+    left: 35%;
+    width: 70px;
+    height: 30px;
+}
+.projectVector{
+     position: absolute;
+    top:35%;
+    left: 5%;
+    width: 70px;
+    height: 70px;
+}
+
