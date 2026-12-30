@@ -3,7 +3,7 @@
 
 
 *{
-    padding: 0:;
+    padding: 0;
     margin: 0;
 }
 
@@ -367,7 +367,225 @@ margin-top: 16px;
     height: 70px;
 }
 
-#contactPart{
-    background:#222831;
+
+
+  /* send messsage part start Heare */
+#sendMessage{
+    background-color : #222831;
     padding: 258px 0;
+    position: relative;
+    border-bottom: 1px solid rgba(238, 238, 238, 0.1);
 }
+.keyboard {
+    position: absolute;
+    top: 60px;
+    left: 1300px;
+}
+
+.mail{
+    position: absolute;
+    bottom: 170px;
+    right: 400px;
+}
+
+.messageLeft{
+    position: relative;
+    width: 600px;
+    
+}
+.messageLeft h4{
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-size: 64px;
+    line-height: 80px;
+    color:#EEEEEE;
+    width: 600px;
+}
+.messageLeft h4 span{
+    color: #00ADB5;
+}
+.messageLeft .groupimg {
+   margin-left: 206px;
+}
+ .vitorimg {
+    position: absolute;
+    top:240px;
+    left:40px;
+}
+.messageContent{
+    display: flex;
+    gap: 48px;
+}
+
+.form label{
+    display: block;
+}
+ .contactFlex{
+    display: flex;
+    column-gap: 24px;
+    margin-bottom: 24px;
+  
+ }
+.name input,
+.email input{
+    width: 288px;
+    background-color: #393E46;
+    opacity: 50%;
+    padding: 16px 0 16px 24px;
+    border: none;
+    border-radius: 16px;
+}
+.name input::placeholder{
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    color:#EEEEEE;
+    opacity: 50%;
+}
+.email input::placeholder{
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    color:#EEEEEE;
+    opacity: 50%;
+}
+.name label,
+.email label{
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    color:#EEEEEE;
+    margin-bottom: 10px;
+}
+
+.messageBox textarea{
+    background-color: #393E46;
+    opacity: 50%;
+    border: none;
+}
+
+.messageBox label{
+     font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    color:#EEEEEE;
+}
+
+.messageBox textarea::placeholder {
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    color: #EEEEEE;
+    opacity: 50%;
+}
+.sendMessage button{
+     padding: 10px 32px;
+     background: #00ADB5 ;
+     border: none;
+     border-radius: 24px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    color:#EEEEEE;
+    text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.5);
+    cursor: pointer;
+    margin-top: 24px;
+}
+.bannerButton button:hover{
+    background-color: rgba(57, 62, 70, 0.75);
+    transition: linear all .3s;
+}
+.sendMessage button i{
+    margin-left: 12px;
+}
+
+ /* futter part Start Heare */
+  #fotterPart{
+    background-color : #222831;
+    padding-top: 100px;
+    padding-bottom: 250px;
+    padding-left: 350px;
+  }
+  .fotterContent{
+    position: relative;
+  }
+.boxOne{
+    position: absolute;
+    left: 170px;
+    width: 475px;
+    height: 48px;
+    display: flex;
+    flex-direction: row;
+  }
+  .home{
+    padding-top: 10px;
+    width: 108px;
+    height: 47px;
+    text-align: center;
+    margin-left: 48px;
+     font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    color:#EEEEEE;
+  }
+
+   .about{
+    padding-top: 10px;
+    width: 143px;
+    height: 47px;
+    text-align: center;
+    margin-left: 48px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    color:#EEEEEE;
+  }
+
+  .contact{
+    padding-top: 10px;
+    width: 128px;
+    height: 47px;
+    text-align: center;
+    margin-left: 48px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    color:#EEEEEE;
+  }
+  i{
+    padding-right: 10px;
+  }
+  .boxTwo{
+    position: absolute;
+    top: 70px;
+    left: 300px;
+    width: 264px;
+    height: 48px;
+    display: flex;
+    flex-direction: row;
+    
+  }
+
+
+  .boxTwo img{
+    padding-right: 24px;
+  }
+  .boxThree{
+    padding: 48px 96px;
+    position: absolute;
+    top: 250px;
+    right: 0;
+  }
+
+
+ .boxThree h5{
+    margin-top: 38px;
+    margin-bottom: 38px;
+    margin-left: 48px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    color:#EEEEEE;
+  }
+
+ /* futter part Ends Heare */
