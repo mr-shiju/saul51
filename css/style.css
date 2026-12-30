@@ -254,9 +254,62 @@ margin-top: 16px;
     opacity: 75%;
     transition: linear all .4s;
 }
+
+.design-box1 {
+    width: 368px;
+    height: 280px;
+    opacity: 100%;
+    background-color: rgba(57, 62, 70, 0.5);
+    border-radius: 16px;
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    padding: 20px;
+    box-sizing: border-box;
+    color: white;
+}
+.workform1 {
+    padding: 45px 32px;
+}
+
+.design-box2 {
+    width: 368px;
+    height: 280px;
+    opacity: 100%;
+    background-color: rgba(57, 62, 70, 0.5);
+    border-radius: 16px;
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    padding: 20px;
+    box-sizing: border-box;
+    color: white;
+    
+}
+.workform2 {
+    padding: 40px 0px;
+    
+}
+
+.design-box3 {
+    width: 368px;
+    height: 280px;
+    opacity: 100%;
+    background-color: rgba(57, 62, 70, 0.5);
+    border-radius: 16px;
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    padding: 20px;
+    box-sizing: border-box;
+    color: white;
+}
+.workform3 {
+    padding: 40px 0px;
+}
+
 .workimg{
-    display: flex;
-    flex-direction: row;
+   display: flex;
+   flex-direction: row;
+    /* flex-wrap: wrap; */
+    align-items: center;
     gap: 24px;
     margin-top: 48px;
 }
@@ -314,3 +367,7 @@ margin-top: 16px;
     height: 70px;
 }
 
+#contactPart{
+    background:#222831;
+    padding: 258px 0;
+}
